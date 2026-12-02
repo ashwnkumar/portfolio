@@ -16,24 +16,29 @@ function Header() {
   const pathname = usePathname();
 
   return (
-    <div className="bg-background w-full flex items-center justify-between py-4 sticky top-0">
-      <div className="flex items-center gap-2 text-xl">
-        <Link href="/" className="font-medium font-serif">
+    <div className="backdrop-blur-xs w-full flex items-center justify-between py-4 px-2 sticky top-0">
+      <div className="flex items-center gap-2 text-2xl">
+        <Link href="/" className="font-serif font-light">
           Ashwin Kumar
         </Link>
       </div>
 
       <div className="flex items-center gap-6">
         {nav.map((n) => (
-          <div key={n.href}>
+          <div
+            key={n.href}
+            className="text-white/60 hover:text-white transition-colors duration-200 ease-in-out text-lg"
+          >
             {pathname === n.href ? (
               <Highlighter
                 action="circle"
-                color="var(--primary)"
+                color="#fff"
                 iterations={1}
-                padding={6}
+                padding={8}
               >
-                <Link href={n.href}>{n.title}</Link>
+                <Link className="text-white" href={n.href}>
+                  {n.title}
+                </Link>
               </Highlighter>
             ) : (
               <Link href={n.href}>{n.title}</Link>

@@ -27,7 +27,7 @@ const work = [
 
 function Work() {
   return (
-    <div className="w-full flex flex-col items-start justify-center">
+    <div className="w-full flex flex-col items-start justify-center px-2">
       <SectionHeader title="Work" />
       <div className="flex flex-col items-center justify-center gap-2 w-full py-4">
         {work.toReversed().map((w, i) => (

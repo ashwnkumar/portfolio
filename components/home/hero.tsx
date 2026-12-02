@@ -13,19 +13,19 @@ const Serif = ({
 
 function Hero() {
   return (
-    <div className="flex flex-col items-start justify-center py-24 gap-8">
-      <h1 className="text-4xl font-serif italic">
+    <div className="flex flex-col items-start justify-center py-24 px-2 gap-8">
+      <h1 className="text-5xl font-serif">
         i build things for the web. <br />{" "}
-        <span className="text-3xl"> they tend to turn out pretty nice. </span>
+        <span className="text-4xl"> they tend to turn out pretty nice. </span>
       </h1>
-      <div className="text-xl space-y-4 text-muted-foreground">
+      <div className="text-xl space-y-4 text-white">
         <p>
-          Hey, I&apos;m Ashwin. I&apos;m a <Serif> Full Stack Developer </Serif>{" "}
-          based in Pune, India.
+          Hey, I&apos;m Ashwin. I&apos;m a Full Stack Developer based in Pune,
+          India.
         </p>
         <p>
-          My happy place is the <Serif> frontend </Serif>, nudging pixels until
-          they behave. I visit the backend too, and we get along fine.
+          My happy place is the frontend, nudging pixels until they behave. I
+          visit the backend too, and we get along fine.
         </p>
         <p>
           When I&apos;m not coding, I&apos;m taking photos, overplaying a song

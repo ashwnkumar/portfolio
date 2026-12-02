@@ -115,7 +115,7 @@ const UnderlineToBackground = ({
       {...props}
     >
       <motion.div
-        className="absolute bg-primary w-full"
+        className="absolute bg-indigo-600 w-full"
         style={{
           height: "var(--underline-height)",
           bottom: "calc(-1 * var(--underline-padding))",

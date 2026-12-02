@@ -36,19 +36,19 @@ function Footer() {
 
   return (
     <div className="flex flex-col items-center justify-around gap-2 w-full">
-      <div className="w-full flex items-center justify-between py-2 border-t text-muted-foreground">
-        <div className="flex items-center">
-          <MapPinSimpleIcon />
-          <p className="font-medium">Pune, MH, India</p>
-          <p className="ml-2 font-serif inline-flex gap-1 items-center">
-            {time}
-          </p>
-        </div>
+      <div className="w-full flex items-center justify-between py-2 border-t text-white">
         <div className="flex items-center gap-2">
           &copy; All Rights Reserved.
         </div>
+        <div className="flex items-center">
+          <MapPinSimpleIcon />
+          <p className="font-medium">Pune, MH, India</p>
+          <p className="ml-2 font-sans inline-flex gap-1 items-center">
+            {time}
+          </p>
+        </div>
       </div>
-      {/* <div className="w-full h-36 relative pb-4">
+      <div className="w-full h-36 relative pb-4">
         <Dither
           waveColor="background"
           backgroundColor="foreground"
@@ -59,10 +59,10 @@ function Footer() {
           waveFrequency={3}
           waveAmplitude={0.2}
           mouseEffect="reveal"
-          mouseRadius={0.3}
+          mouseRadius={0.4}
           palette={[]}
-          scale={1}
-          contrast={1}
+          scale={2}
+          contrast={0.9}
           brightness={0}
           mouseStrength={1}
           trail={0.35}
@@ -71,7 +71,7 @@ function Footer() {
           intro={false}
           disableAnimation={false}
         />
-      </div> */}
+      </div>
     </div>
   );
 }

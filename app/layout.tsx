@@ -8,7 +8,7 @@ import Footer from "@/components/footer";
 
 const merriweatherHeading = Merriweather({
   subsets: ["latin"],
-  variable: "--font-heading",
+  variable: "--font-serif",
 });
 
 const geistSans = Geist({
@@ -39,11 +39,17 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         merriweatherHeading.variable,
       )}
     >
-      <body className="min-h-full flex flex-col md:max-w-2xl w-full mx-auto ">
+      <body className="relative min-h-screen text-white">
+        <div
+          aria-hidden="true"
+          className="fixed inset-0 -z-10 bg-linear-to-b from-indigo-950 to-indigo-300"
+        />
         <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
-          <Header />
-          <main className="flex-1">{children}</main>
-          <Footer />
+          <div className="mx-auto flex min-h-screen w-full flex-col md:max-w-2xl">
+            <Header />
+            <main className="flex-1">{children}</main>
+            <Footer />
+          </div>
         </ThemeProvider>
       </body>
     </html>
